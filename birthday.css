@@ -98,6 +98,27 @@ button:focus-visible, a:focus-visible { outline: 2px solid var(--gold); outline-
   font-size: 14px;
   line-height: 1.65;
 }
+.intro-date {
+  display: inline-flex;
+  align-items: center;
+  gap: 11px;
+  margin: 18px 0 0;
+  padding: 9px 12px;
+  border: 1px solid rgba(212,180,107,.3);
+  background: rgba(212,180,107,.055);
+  color: var(--ink);
+  font-size: 11px;
+  line-height: 1.2;
+}
+.intro-date span {
+  padding-right: 10px;
+  border-right: 1px solid rgba(212,180,107,.38);
+  color: var(--gold);
+  font-size: 8px;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+}
+.intro-date time { letter-spacing: .025em; }
 .intro-side {
   display: flex;
   align-items: center;
