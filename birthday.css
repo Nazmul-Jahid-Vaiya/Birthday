@@ -24,7 +24,6 @@
 html { scroll-behavior: smooth; }
 body {
   margin: 0;
-  min-width: 320px;
   background:
     radial-gradient(circle at 82% 8%, rgba(212, 180, 107, .055), transparent 24rem),
     var(--canvas);
@@ -166,7 +165,6 @@ button:focus-visible, a:focus-visible { outline: 2px solid var(--gold); outline-
 .cinema-screen {
   position: relative;
   aspect-ratio: 16 / 8.7;
-  min-height: 390px;
   max-height: 620px;
   overflow: hidden;
   isolation: isolate;
@@ -578,8 +576,19 @@ kbd { padding: 3px 5px; border: 1px solid var(--rule); color: var(--ink-soft); f
   .film-details { align-items: start; flex-direction: column; gap: 8px; padding-top: 12px; }
   .film-hint { display: none; }
   .memories { padding: 52px 0 43px; }
-  .memory-strip { grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 7px; }
-  .memory-card:nth-child(n+6) { display: none; }
+  .memory-strip {
+    grid-template-columns: none;
+    grid-auto-flow: column;
+    grid-auto-columns: calc((100% - 28px) / 4.5);
+    gap: 7px;
+    overflow-x: auto;
+    padding: 0 24px 10px 0;
+    overscroll-behavior-x: contain;
+    scroll-snap-type: x mandatory;
+    scrollbar-color: rgba(212,180,107,.35) transparent;
+    scrollbar-width: thin;
+  }
+  .memory-card { scroll-snap-align: start; }
   .letter-section { padding-bottom: 44px; }
   .birthday-letter summary { min-height: 86px; grid-template-columns: 40px 1fr auto; gap: 12px; padding: 15px; }
   .letter-seal { width: 38px; height: 38px; }
@@ -599,8 +608,7 @@ kbd { padding: 3px 5px; border: 1px solid var(--rule); color: var(--ink-soft); f
   .intro-text { font-size: 12px; }
   .big-play { top: 19%; left: 82%; width: 78px; height: 78px; }
   .screen-copy h2 { font-size: 38px; }
-  .memory-strip { grid-template-columns: repeat(3, minmax(0, 1fr)); }
-  .memory-card:nth-child(n+4) { display: none; }
+  .memory-strip { grid-auto-columns: calc((100% - 21px) / 3.2); }
   .memories-heading { align-items: start; flex-direction: column; gap: 8px; }
   .memories-heading h2 { font-size: 23px; }
   .birthday-letter summary { grid-template-columns: 34px minmax(0, 1fr); gap: 9px 10px; padding: 12px; }
