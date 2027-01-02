@@ -101,24 +101,47 @@ button:focus-visible, a:focus-visible { outline: 2px solid var(--gold); outline-
 .intro-date {
   display: inline-flex;
   align-items: center;
-  gap: 11px;
+  gap: 12px;
   margin: 18px 0 0;
-  padding: 9px 12px;
-  border: 1px solid rgba(212,180,107,.3);
-  background: rgba(212,180,107,.055);
+  padding: 9px 15px 9px 9px;
+  border: 1px solid rgba(212,180,107,.42);
+  border-radius: 3px;
+  background: linear-gradient(110deg, rgba(212,180,107,.1), rgba(212,180,107,.025) 78%), #141812;
+  box-shadow: 0 0 0 1px rgba(212,180,107,.045), 0 8px 24px rgba(0,0,0,.2);
   color: var(--ink);
-  font-size: 11px;
-  line-height: 1.2;
 }
-.intro-date span {
-  padding-right: 10px;
-  border-right: 1px solid rgba(212,180,107,.38);
+.intro-date-icon {
+  width: 34px;
+  height: 34px;
+  display: grid;
+  flex: 0 0 34px;
+  place-items: center;
+  border: 1px solid rgba(212,180,107,.28);
+  border-radius: 2px;
+  background: rgba(212,180,107,.065);
   color: var(--gold);
+}
+.intro-date-icon svg {
+  width: 17px;
+  height: 17px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.4;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.intro-date-copy { display: grid; gap: 3px; }
+.intro-date-label {
   font-size: 8px;
+  line-height: 1;
   letter-spacing: .12em;
   text-transform: uppercase;
 }
-.intro-date time { letter-spacing: .025em; }
+.intro-date time {
+  color: var(--ink);
+  font: 500 14px/1.2 var(--display);
+  letter-spacing: .005em;
+}
 .intro-side {
   display: flex;
   align-items: center;
