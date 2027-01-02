@@ -130,13 +130,7 @@ button:focus-visible, a:focus-visible { outline: 2px solid var(--gold); outline-
   stroke-linecap: round;
   stroke-linejoin: round;
 }
-.intro-date-copy { display: grid; gap: 3px; }
-.intro-date-label {
-  font-size: 8px;
-  line-height: 1;
-  letter-spacing: .12em;
-  text-transform: uppercase;
-}
+.intro-date-copy { display: grid; }
 .intro-date time {
   color: var(--ink);
   font: 500 14px/1.2 var(--display);
