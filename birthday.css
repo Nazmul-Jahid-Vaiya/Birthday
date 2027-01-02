@@ -272,6 +272,12 @@ button:focus-visible, a:focus-visible { outline: 2px solid var(--gold); outline-
   color: var(--gold);
   font: 500 clamp(14px, 1.5vw, 18px)/1.5 "Noto Sans Bengali", var(--body), sans-serif;
 }
+.glowing-heart {
+  display: inline-block;
+  margin-inline-start: .08em;
+  transform-origin: center;
+  animation: blue-heart-glow 1.8s ease-in-out infinite alternate;
+}
 .scene-bengali[hidden] { display: none; }
 .scene-counter {
   position: absolute;
@@ -539,6 +545,10 @@ kbd { padding: 3px 5px; border: 1px solid var(--rule); color: var(--ink-soft); f
 @keyframes love-glow {
   from { text-shadow: 0 0 3px rgba(212,180,107,.35), 0 0 8px rgba(212,180,107,.18); }
   to { text-shadow: 0 0 7px rgba(212,180,107,.9), 0 0 17px rgba(212,180,107,.5); }
+}
+@keyframes blue-heart-glow {
+  from { filter: drop-shadow(0 0 2px rgba(76,154,255,.7)) drop-shadow(0 0 5px rgba(50,129,255,.4)); transform: scale(1); }
+  to { filter: drop-shadow(0 0 5px rgba(111,184,255,.95)) drop-shadow(0 0 13px rgba(44,118,255,.8)); transform: scale(1.1); }
 }
 
 @media (min-width: 761px) {

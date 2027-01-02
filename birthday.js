@@ -182,7 +182,16 @@
     title.innerHTML = scene.title.replace(/\n/g, "<br>");
     caption.textContent = scene.caption;
     detailCaption.textContent = scene.caption;
-    bengali.textContent = scene.bengali || "";
+    if (scene.bengali) {
+      const heart = document.createElement("span");
+      heart.className = "glowing-heart";
+      heart.setAttribute("role", "img");
+      heart.setAttribute("aria-label", "blue heart");
+      heart.textContent = "💙";
+      bengali.replaceChildren(document.createTextNode(`${scene.bengali} `), heart);
+    } else {
+      bengali.replaceChildren();
+    }
     bengali.hidden = !scene.bengali;
   }
 
