@@ -404,6 +404,7 @@ kbd { padding: 3px 5px; border: 1px solid var(--rule); color: var(--ink-soft); f
   letter-spacing: -.025em;
 }
 .memories-note { margin: 0 0 3px; color: var(--muted); font-size: 10px; }
+.memory-swipe-cue { display: none; }
 .memory-strip { display: grid; grid-template-columns: repeat(10, minmax(0, 1fr)); gap: 8px; }
 .memory-card {
   position: relative;
@@ -576,6 +577,19 @@ kbd { padding: 3px 5px; border: 1px solid var(--rule); color: var(--ink-soft); f
   .film-details { align-items: start; flex-direction: column; gap: 8px; padding-top: 12px; }
   .film-hint { display: none; }
   .memories { padding: 52px 0 43px; }
+  .memories-heading { flex-wrap: wrap; }
+  .memory-swipe-cue {
+    display: inline-flex;
+    flex: 0 0 100%;
+    align-items: center;
+    gap: 7px;
+    margin: 0;
+    color: var(--gold);
+    font-size: 9px;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+  }
+  .memory-swipe-cue span { font-size: 14px; line-height: 1; }
   .memory-strip {
     grid-template-columns: none;
     grid-auto-flow: column;
