@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#121312">
+  <meta name="description" content="A shared birthday film for two brothers celebrating on the same day—made from favorite memories and one wish for them both.">
+  <title>A birthday film for two</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Noto+Sans+Bengali:wght@400;500;600&family=Playfair+Display:wght@500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="birthday.css">
+  <script src="birthday.js" defer></script>
+</head>
+<body>
+  <div class="page-shell">
+    <header class="topbar">
+      <a class="brand" href="#top" aria-label="Birthday film home">
+        <span class="brand-mark" aria-hidden="true">II</span>
+        <span class="brand-name">The birthday edition<br><span>Private archive</span></span>
+      </a>
+      <div class="topbar-note"><span class="status-dot"></span> Two stories · one day</div>
+      <a class="topbar-link" href="#film">Enter the film <span aria-hidden="true">↗</span></a>
+    </header>
+
+    <main id="top">
+      <section class="intro" aria-labelledby="page-title">
+        <div class="intro-copy">
+          <p class="eyebrow"><span class="eyebrow-line"></span> A birthday in two volumes</p>
+          <h1 id="page-title">Two hearts.<br><em>One shared day.</em></h1>
+          <p class="intro-text">A private collection of moments, made for the two brothers who turn one ordinary date into something worth remembering.</p>
+        </div>
+        <div class="intro-side">
+          <span class="sun-doodle" aria-hidden="true">✦</span>
+          <p>Edition No. 02<br><span class="intro-love">Made with love</span></p>
+        </div>
+      </section>
+
+      <section id="film" class="film-section" aria-label="Birthday photo film">
+        <div class="player" id="player">
+          <audio id="filmAudio" src="birthday-assets/birthday-soundtrack.mp3" preload="auto" loop></audio>
+          <div class="cinema-screen" id="cinemaScreen">
+            <img class="screen-blur" id="screenBlur" src="birthday-assets/911176865_18490082392128101_8915389995530829720_n.jpg" alt="" aria-hidden="true">
+            <div class="screen-shade"></div>
+            <img class="screen-photo is-active" id="screenPhoto" src="birthday-assets/911176865_18490082392128101_8915389995530829720_n.jpg" alt="One of the birthday brothers taking a moment on the red steps">
+            <img class="screen-photo" id="screenPhotoNext" src="birthday-assets/911176865_18490082392128101_8915389995530829720_n.jpg" alt="" aria-hidden="true">
+            <div class="film-grain" aria-hidden="true"></div>
+            <div class="screen-topline"><span class="screen-live"><i></i><span id="screenStatus">READY TO PLAY</span></span></div>
+            <div class="screen-copy" id="screenCopy" aria-live="polite" aria-atomic="true">
+              <p class="scene-kicker" id="sceneKicker">Both birthdays, same day</p>
+              <h2 id="sceneTitle">A day for<br>both of you.</h2>
+              <p class="scene-caption" id="sceneCaption">One shared date. Two remarkable stories. Countless memories still to come.</p>
+              <p class="scene-bengali" id="sceneBengali" lang="bn" hidden></p>
+            </div>
+            <button class="big-play" id="startButton" type="button" aria-label="Play birthday film">
+              <span class="big-play-icon" aria-hidden="true">▶</span>
+              <span>Play your film</span>
+            </button>
+            <div class="scene-counter"><span id="currentScene">01</span><span class="counter-slash">/</span><span id="totalScenes">10</span></div>
+            <div class="celebration" id="celebration" aria-hidden="true"></div>
+            <div class="cinema-vignette" aria-hidden="true"></div>
+          </div>
+
+          <div class="player-controls">
+            <button class="control-button play-toggle" id="playToggle" type="button" aria-label="Play film" title="Play or pause">
+              <span id="playGlyph" aria-hidden="true">▶</span>
+            </button>
+            <div class="timeline-wrap">
+              <div class="timeline" id="timeline" role="group" aria-label="Choose a memory"></div>
+              <div class="timeline-meta"><span id="playState">READY WHEN YOU ARE</span><span id="timeLabel">00:00 / 00:47</span></div>
+            </div>
+            <button class="control-button icon-button" id="fullscreenButton" type="button" aria-label="Enter full screen" title="Full screen">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 4H4v4M16 4h4v4M20 16v4h-4M4 16v4h4"/></svg>
+            </button>
+          </div>
+        </div>
+
+        <div class="film-details">
+          <div class="film-caption">
+            <span class="caption-star" aria-hidden="true">✳</span>
+            <p id="detailCaption">One shared date. Two remarkable stories. Countless memories still to come.</p>
+          </div>
+          <p class="film-hint"><kbd>Space</kbd> to play <span>·</span> <kbd>←</kbd> <kbd>→</kbd> to skip</p>
+        </div>
+      </section>
+
+      <section class="memories" aria-label="Memories in this film">
+        <div class="memories-heading">
+          <div><p class="eyebrow"><span class="eyebrow-line"></span> The good stuff</p><h2>Two lives, a thousand memories</h2></div>
+          <p class="memories-note">For both of you, with love.</p>
+        </div>
+        <div class="memory-strip" id="memoryStrip"></div>
+      </section>
+
+      <section class="letter-section" aria-label="A birthday letter">
+        <details class="birthday-letter">
+          <summary>
+            <span class="letter-seal" aria-hidden="true">✦</span>
+            <span class="letter-heading">A little note for both of you</span>
+            <span class="letter-action">
+              <span class="letter-action-open">Open your letter</span>
+              <span class="letter-action-close">Close your letter</span>
+              <span class="letter-action-icon" aria-hidden="true">+</span>
+            </span>
+          </summary>
+          <div class="letter-content">
+            <span class="letter-rule" aria-hidden="true"></span>
+            <div>
+              <p class="letter-salutation">To our two vaiyas,</p>
+              <p>You each bring your own kind of light—and somehow, everything feels brighter when you’re together. May the year ahead bring laughter that lasts too long, roads worth taking, and all the good things you’ve earned.</p>
+              <p>We love you. Happy birthday.</p>
+              <p class="letter-bengali" lang="bn">দুই ভাইয়াকে জন্মদিনের অনেক শুভেচ্ছা</p>
+            </div>
+          </div>
+        </details>
+      </section>
+    </main>
+
+    <footer class="footer"><span>Made for both of you—and all the good days still to come.</span><span>Happy birthday, vaiyas <b>✳</b></span></footer>
+  </div>
+</body>
+</html>
