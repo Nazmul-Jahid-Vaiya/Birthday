@@ -408,11 +408,16 @@ kbd { padding: 3px 5px; border: 1px solid var(--rule); color: var(--ink-soft); f
 }
 .letter-section { padding: 0 0 60px; }
 .birthday-letter {
-  border: 1px solid rgba(212,180,107,.36);
-  background: #141812;
-  transition: border-color .25s ease, background .25s ease;
+  border: 1px solid rgba(212,180,107,.64);
+  background: linear-gradient(105deg, rgba(212,180,107,.08), transparent 48%), #141812;
+  box-shadow: 0 0 0 1px rgba(212,180,107,.08), 0 12px 34px rgba(212,180,107,.09);
+  transition: border-color .25s ease, background .25s ease, box-shadow .25s ease;
 }
-.birthday-letter[open] { border-color: rgba(212,180,107,.72); background: #171a14; }
+.birthday-letter[open] {
+  border-color: rgba(212,180,107,.9);
+  background: linear-gradient(105deg, rgba(212,180,107,.1), transparent 52%), #171a14;
+  box-shadow: 0 0 0 1px rgba(212,180,107,.12), 0 14px 40px rgba(212,180,107,.13);
+}
 .birthday-letter summary {
   min-height: 100px;
   display: grid;
